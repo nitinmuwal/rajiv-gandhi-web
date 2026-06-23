@@ -1,0 +1,15 @@
+body{
+font-family:Arial;
+padding:20px;
+background:#f5f5f5;
+}
+
+h1{
+text-align:center;
+}
+
+#notices{
+background:white;
+padding:20px;
+border-radius:10px;
+}
